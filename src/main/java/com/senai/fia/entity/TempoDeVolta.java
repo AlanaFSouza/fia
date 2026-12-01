@@ -6,6 +6,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.sql.Timestamp;
+import java.time.LocalTime;
 
 @Getter
 @Setter
@@ -21,10 +22,7 @@ public class TempoDeVolta {
     private Integer id;
 
     @Column(name = "tempo", nullable = false)
-    private Timestamp tempo;
-
-    @Column(name = "pista", nullable = false)
-    private String pista;
+    private LocalTime tempo;
 
     @Column(name = "piloto_id", unique = true, nullable = false)
     private Integer piloto_id;
